@@ -9,7 +9,7 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       
@@ -19,5 +19,6 @@ jobs:
           PLUGIN_TARGET_URL: "https://cnb.cool/lwenk/shulker/InventoryBackup.git"
           PLUGIN_AUTH_TYPE: "https"
           PLUGIN_USERNAME: "cnb"
+          PLUGIN_PUSH_TAGS: "true"
           PLUGIN_PASSWORD: ${{ secrets.GIT_SYNC_PASSWORD }}
           PLUGIN_FORCE: "true"
